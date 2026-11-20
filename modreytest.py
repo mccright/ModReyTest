@@ -5,6 +5,13 @@ import os
 # See the readme.md at:
 # https://github.com/mccright/ModReyTest/blob/main/README.md
 
+"""
+The script in this repo is my initial attempt to *emulate* this test.  
+1. It selects 20 words from a google resource "20k.txt" at https://github.com/first20hours/google-10000-english.  ToDo: *I need a list better taylored to a ModRey test -- where using semantically and phonemically unrelated words improves the quality of test results*.  
+2. Presents each for 3 seconds.  
+3. After displaying all 20, it prompts the user to input the words they remenber.  
+4. Finally, it outputs the number of matches and which input strings matched members of the list presented.  
+"""
 
 # Implementing a strict function signature may help to
 # ensure code written by any users will look recognizable
